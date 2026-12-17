@@ -1,5 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 oozoofrog and GestureHub contributors.
+// See THIRD_PARTY_NOTICES.md for preserved upstream MIT notices (Copyright (c) 2026 BrickleRex).
 //
 // Zero-dependency sensor replay SDK for iOS/watchOS test apps.
 // A host tool (GestureHub `SensorReplayStager`, or mac-pilot) stages a v1 timeline JSON into the app's
